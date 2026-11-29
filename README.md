@@ -4,6 +4,8 @@ This repository contains the work for my EoY project in AI in Healthcare. For th
 
 This project focused on predicting whether or not a speaker will be diagnosed with dementia. The dataset used in this project is DementiaNet, a collection of celebrity recordings up to fifteen years before their eventual diagnosis with dementia and a control set of recordings from celebrities with no history of dementia. Unlike prior works, this project focused on using audio data that was spontaneous, unscripted, and not in a controlled environment. I started by handengineering features and creating an XGBoost model which showcased promising results, nearly matching the DementiaNet benchmark. I then built a Convolutional Neural Network (CNN) to try to improve the accuracy of the predictions. This had poor results, likely due to the limited amount of data available relative to the potential feature space. I attempted to improve on this by finetuning a pre-trained audio model. Specifically, I compared Wav2Vec2 and HuBERT, two foundational models that have approximately 94M parameters each. Due to limited compute power, I had to significantly downsample and truncate the raw audio files; however, a finetuned Wav2Vec2 model was able to achieve 70% accuracy despite only being trained on the first 15 seconds of each audio clip.
 
+See HRP_Project.pdf for a detailed description of the process and the results of the project. 
+
 ## Setup
 
 Use uv to create the virtual environment and sync dependencies.
