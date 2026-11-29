@@ -6,7 +6,7 @@ This project focused on predicting whether or not a speaker will be diagnosed wi
 
 See HRP_Project.pdf for a detailed description of the process and the results of the project. 
 
-Powerpoint recording can be found at https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=92299da7-7743-47dc-be7d-b51101020c18&start=0
+Powerpoint recording can be found at https://utexas.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=92299da7-7743-47dc-be7d-b51101020c18&start=0. Note that the audio in the .mp4 in the repository is slightly off. 
 
 ## Setup
 
